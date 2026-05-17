@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>James Louis E. Ople — IT Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ░░ CANVAS BACKGROUND ░░ -->
+  <canvas id="bg-canvas"></canvas>
+
+  <!-- ░░ NAVIGATION ░░ -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">JL<span class="accent">.</span></a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about"    class="nav-link">About</a></li>
+        <li><a href="#skills"   class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact"  class="nav-link">Contact</a></li>
+        <li><a href="#contact"  class="nav-cta">Hire Me</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ░░ HERO ░░ -->
+  <section id="hero">
+    <div class="container">
+      <div class="hero-visual">
+        <div class="avatar-ring">
+          <div class="avatar-inner">
+            <img
+              src="formal_for_1x1_or_2x2.jpg"
+              alt="James Louis E. Ople"
+              class="avatar-photo"
+            />
+          </div>
+          <div class="ring ring-1"></div>
+          <div class="ring ring-2"></div>
+          <div class="ring ring-3"></div>
+          <div class="orbit-dot dot-1"></div>
+          <div class="orbit-dot dot-2"></div>
+        </div>
+      </div>
+      <div class="hero-content">
+        <p class="hero-eyebrow"><span class="blink-cursor">▋</span> Available for work</p>
+        <h1 class="hero-name">
+          <span class="line-reveal">James Louis E. Ople</span>
+        
+        </h1>
+        <div class="hero-title-wrap">
+          <span class="hero-title-static">I build&nbsp;</span>
+          <span class="hero-typed" id="typed-text"></span><span class="typed-cursor">|</span>
+        </div>
+        <p class="hero-sub">
+          Information Technology graduate majoring in Web &amp; Mobile Application Development.
+          Passionate about frontend development, system design, and delivering clean,
+          user-friendly digital experiences.
+        </p>
+        <div class="hero-actions">
+          <a href="OPLE__JAMES_LOUIS_E_-CV_pdf.pdf" target="_blank" rel="noopener noreferrer" class="btn-primary btn-cv">
+            <svg class="btn-icon" viewBox="0 0 20 20" fill="currentColor" width="16" height="16"><path d="M4 4a2 2 0 012-2h4.586A2 2 0 0112 2.586L15.414 6A2 2 0 0116 7.414V16a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 6a1 1 0 011-1h6a1 1 0 110 2H7a1 1 0 01-1-1zm1 3a1 1 0 100 2h6a1 1 0 100-2H7z"/></svg>
+            View My CV
+          </a>
+          <a href="#projects" class="btn-ghost">View Work</a>
+          <a href="#contact"  class="btn-ghost">Get in Touch</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><span class="stat-num">3+</span><span class="stat-lbl">Projects</span></div>
+          <div class="stat-divider"></div>
+          <div class="stat"><span class="stat-num">4</span><span class="stat-lbl">Years Study</span></div>
+          <div class="stat-divider"></div>
+          <div class="stat"><span class="stat-num">1</span><span class="stat-lbl">Internship</span></div>
+        </div>
+      </div>
+    </div>
+    <a href="#about" class="scroll-hint" aria-label="Scroll down">
+      <span class="scroll-label">scroll</span>
+      <span class="scroll-arrow">↓</span>
+    </a>
+  </section>
+
+  <!-- ░░ ABOUT ░░ -->
+  <section id="about">
+    <div class="container">
+      <div class="section-tag">01 / About</div>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <h2 class="section-heading">Turning ideas into<br /><em>living, breathing</em> products</h2>
+          <p>
+            Hey! I'm James — an Information Technology graduate from Bulacan State University,
+            majoring in Web and Mobile Application Development (WMAD). I thrive where clean
+            code meets intuitive design.
+          </p>
+          <p>
+            I have hands-on experience in frontend development, system development through
+            freelance projects and internship. I'm interested in IT Service Management,
+            client support, and continuously sharpening my technical skills through
+            real-world projects.
+          </p>
+          <p>
+            I work well in teams, communicate clearly, and adapt quickly to different
+            challenges — whether it's building a new feature or troubleshooting a complex system.
+          </p>
+          <div class="about-chips">
+            <span class="chip">HTML</span>
+            <span class="chip">CSS</span>
+            <span class="chip">JavaScript</span>
+            <span class="chip">MySQL</span>
+            <span class="chip">Responsive Design</span>
+            <span class="chip">Networking</span>
+          </div>
+          <a href="OPLE__JAMES_LOUIS_E_-CV_pdf.pdf" target="_blank" rel="noopener noreferrer" class="btn-primary">Download CV ↗</a>
+        </div>
+        <div class="about-card-col reveal delay-2">
+          <div class="about-card">
+            <div class="card-icon">🎓</div>
+            <h3>Education</h3>
+            <p>B.S. Information Technology<br /><span>Bulacan State University — 2022–2026</span></p>
+          </div>
+          <div class="about-card">
+            <div class="card-icon">💼</div>
+            <h3>Internship</h3>
+            <p>Educational Development Office<br /><span>Bulacan State University — Jan–Apr 2026</span></p>
+          </div>
+          <div class="about-card">
+            <div class="card-icon">🏫</div>
+            <h3>Senior High School</h3>
+            <p>STEM Track<br /><span>St. John The Baptist Catholic School — 2020–2022</span></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ SKILLS ░░ -->
+  <section id="skills">
+    <div class="container">
+      <div class="section-tag">02 / Skills</div>
+      <h2 class="section-heading reveal">The tech I<br /><em>wield daily</em></h2>
+      <div class="skills-grid">
+
+        <div class="skill-card reveal">
+          <div class="skill-card-top">
+            <span class="skill-icon">⚡</span>
+            <span class="skill-category">Frontend</span>
+          </div>
+          <ul>
+            <li>HTML5</li>
+            <li>CSS3</li>
+            <li>JavaScript</li>
+            <li>Responsive Website Design</li>
+          </ul>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar" data-pct="85"></div>
+          </div>
+        </div>
+
+        <div class="skill-card reveal delay-1">
+          <div class="skill-card-top">
+            <span class="skill-icon">🛠</span>
+            <span class="skill-category">Backend & Database</span>
+          </div>
+          <ul>
+            <li>Basic Backend Development</li>
+            <li>MySQL</li>
+            <li>System Testing & Debugging</li>
+          </ul>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar" data-pct="65"></div>
+          </div>
+        </div>
+
+        <div class="skill-card reveal delay-2">
+          <div class="skill-card-top">
+            <span class="skill-icon">🖥</span>
+            <span class="skill-category">IT & Networking</span>
+          </div>
+          <ul>
+            <li>Computer Assembly</li>
+            <li>Hardware Troubleshooting</li>
+            <li>Basic Networking</li>
+            <li>Cisco Concepts</li>
+          </ul>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar" data-pct="70"></div>
+          </div>
+        </div>
+
+        <div class="skill-card reveal delay-1">
+          <div class="skill-card-top">
+            <span class="skill-icon">🤝</span>
+            <span class="skill-category">Soft Skills</span>
+          </div>
+          <ul>
+            <li>Teamwork & Collaboration</li>
+            <li>Communication Skills</li>
+            <li>Problem Solving</li>
+            <li>Time Management</li>
+            <li>Adaptability</li>
+          </ul>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar" data-pct="90"></div>
+          </div>
+        </div>
+
+        <div class="skill-card reveal delay-2">
+          <div class="skill-card-top">
+            <span class="skill-icon">📁</span>
+            <span class="skill-category">Document & Content</span>
+          </div>
+          <ul>
+            <li>Digital File Management</li>
+            <li>Document Organization</li>
+            <li>Content Management</li>
+            <li>Research Journal Processing</li>
+          </ul>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar" data-pct="80"></div>
+          </div>
+        </div>
+
+        <div class="skill-card reveal delay-3">
+          <div class="skill-card-top">
+            <span class="skill-icon">🔧</span>
+            <span class="skill-category">Dev Practices</span>
+          </div>
+          <ul>
+            <li>System Testing</li>
+            <li>Debugging</li>
+            <li>Client Communication</li>
+            <li>Agile Teamwork</li>
+          </ul>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar" data-pct="72"></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ PROJECTS ░░ -->
+  <section id="projects">
+    <div class="container">
+      <div class="section-tag">03 / Projects</div>
+      <h2 class="section-heading reveal">Selected<br /><em>work</em></h2>
+      <div class="projects-grid">
+
+        <article class="project-card featured reveal">
+          <div class="project-label">Capstone Project</div>
+          <div class="project-meta">
+            <span class="project-num">01</span>
+            <div class="project-links">
+              <a href="#" aria-label="Live">↗</a>
+            </div>
+          </div>
+          <h3>Click Set Book</h3>
+          <p>A clinic appointment system developed as a capstone project. Focused on frontend development and assisted with backend tasks. Created simple, user-friendly pages for appointment scheduling and management.</p>
+          <div class="project-tags">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>MySQL</span>
+          </div>
+        </article>
+
+        <article class="project-card reveal delay-1">
+          <div class="project-meta">
+            <span class="project-num">02</span>
+            <div class="project-links">
+              <a href="https://nurevolifeph.com" target="_blank" rel="noopener noreferrer" aria-label="Live site">↗</a>
+            </div>
+          </div>
+          <h3>Clinic Product Management System</h3>
+          <p>Freelance project — worked with a team of three developers to build a product management system for a clinic. Helped develop features for nurevolifeph.com and worked directly with the client to meet requirements.</p>
+          <div class="project-tags">
+            <span>Freelance</span><span>Frontend</span><span>Backend</span><span>MySQL</span>
+          </div>
+        </article>
+
+        <article class="project-card reveal delay-2">
+          <div class="project-meta">
+            <span class="project-num">03</span>
+            <div class="project-links">
+              <a href="#" aria-label="More info">↗</a>
+            </div>
+          </div>
+          <h3>EDO Internship — LCP Website</h3>
+          <p>During internship at Bulacan State University's Educational Development Office, helped arrange and manage content for the LCP website, processed and converted research journals into organized digital files, and improved document workflows.</p>
+          <div class="project-tags">
+            <span>Content Management</span><span>Web</span><span>Documentation</span>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ CONTACT ░░ -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-tag">04 / Contact</div>
+      <div class="contact-grid">
+        <div class="contact-left reveal">
+          <h2 class="section-heading">Let's build<br /><em>something great</em></h2>
+          <p>Whether you have a project in mind, a role to fill, or just want to connect — my inbox is always open.</p>
+          <div class="contact-methods">
+            <a href="mailto:jameslouisople16@gmail.com" class="contact-method">
+              <span class="method-icon">✉</span>
+              <div>
+                <span class="method-label">Email</span>
+                <span class="method-val">jameslouisople16@gmail.com</span>
+              </div>
+            </a>
+            <a href="tel:+639687340670" class="contact-method">
+              <span class="method-icon">📞</span>
+              <div>
+                <span class="method-label">Phone</span>
+                <span class="method-val">09687340670</span>
+              </div>
+            </a>
+            <a href="#" class="contact-method">
+              <span class="method-icon">📍</span>
+              <div>
+                <span class="method-label">Location</span>
+                <span class="method-val">Sapang Bayan, Calumpit, Bulacan</span>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <form class="contact-form reveal delay-2" id="contact-form" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Your name" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="What's this about?" />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+          </div>
+          <button type="submit" class="btn-primary btn-full" id="submit-btn">
+            <span class="btn-text">Send Message →</span>
+            <span class="btn-sending" aria-hidden="true">Sending…</span>
+          </button>
+          <div class="form-success" id="form-success" aria-live="polite">
+            ✓ Message sent! I'll get back to you soon.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ FOOTER ░░ -->
+  <footer>
+    <div class="container footer-inner">
+      <span class="footer-logo">JL<span class="accent">.</span></span>
+      <p>© 2026 James Louis E. Ople. Built with vanilla HTML, CSS &amp; JS.</p>
+      <p class="footer-right">Designed &amp; developed with ♥</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
